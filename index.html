@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#151b17"><script>try{if(localStorage.getItem("itpanda-theme")==="light")document.documentElement.dataset.theme="light";}catch{}</script>
 <meta name="description" content="Ką Vilniaus IT panda veikia dabar? Interaktyvi dienotvarkė ir trumpi IT patarimai.">
-<title>ITPanda v12 | Meistro kambarys</title>
+<title>ITPanda v13 | Meistro kambarys</title>
 <style>
 :root{color-scheme:dark;--bg:#151b17;--panel:#1b231d;--ink:#f7f5e9;--soft:#b5c3b4;--line:#3a483d;--lime:#d6fa83;--base:#151c17;--pressed:#2b3b27;--button-ink:#182314;--mono:ui-monospace,Consolas,monospace}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 system-ui,sans-serif}button{font:inherit;cursor:pointer}button:focus-visible{outline:2px solid var(--lime);outline-offset:4px}main{max-width:1180px;padding:0 36px;margin:auto}.top{min-height:84px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:10px}.brand{font-weight:850;font-size:1.55rem;letter-spacing:-.07em}.brand em{font-style:normal;color:var(--lime)}.version{font: .85rem var(--mono);color:var(--soft);margin-left:.7rem}.time{text-align:right;font:.86rem var(--mono);color:var(--soft)}.time strong{color:var(--ink);display:block;font-size:1.12rem}.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:26px;margin:34px 0 26px}.scene{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:20px;align-self:start;background:#253429}.scene svg{display:block;width:100%;height:auto}.tag{position:absolute;z-index:1;top:17px;left:17px;padding:.42rem .65rem;background:#111b16;color:#d6fa83;border-radius:5px;font: .79rem var(--mono);letter-spacing:.07em}.info{display:flex;flex-direction:column;justify-content:center;min-width:0}.kicker,.label{color:var(--lime);font:.83rem var(--mono);letter-spacing:.11em;text-transform:uppercase;margin:0 0 10px}.info h1{font-size:clamp(2.4rem,5vw,4.35rem);letter-spacing:-.085em;line-height:.98;margin:0;text-wrap:balance}.info p:not(.kicker){color:var(--soft);max-width:34ch;margin:15px 0 20px;min-height:3em}.buttons{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);padding:.66rem .92rem;font-weight:650}.btn:hover,.step:hover{border-color:var(--lime)}.btn[hidden]{display:none}.primary{background:var(--lime);color:var(--button-ink);border-color:var(--lime)}.lower{display:grid;grid-template-columns:1.6fr 1fr;gap:26px;margin-bottom:26px}.schedule,.tip{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:19px}.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.step{text-align:left;color:var(--ink);background:var(--base);border:1px solid var(--line);border-radius:7px;padding:.48rem .6rem;line-height:1.25;min-height:52px;font-weight:650;font-size:.95rem}.step small{display:block;font: .78rem var(--mono);color:var(--soft);margin-top:.25em}.step[aria-pressed=true]{border-color:var(--lime);background:var(--pressed)}.tip p:not(.label){margin:0 0 14px;min-height:3em}.tip .buttons{align-items:center}.top-tools{display:flex;align-items:center;gap:12px}.theme{border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);padding:.38rem .63rem;font-weight:650;font-size:.88rem;white-space:nowrap}:root[data-theme=light] .theme{background:var(--pressed);border-color:var(--lime)}.theme:hover{border-color:var(--lime)}
 :root[data-theme=light]{color-scheme:light;--bg:#f4f6ed;--panel:#fffdf6;--ink:#17231b;--soft:#43574a;--line:#abb8a7;--lime:#325c32;--base:#f3f6ea;--pressed:#dcebc8;--button-ink:#fff}
@@ -27,7 +27,7 @@
 .net-note{font-size:.86rem}.net-card summary{cursor:pointer;color:var(--lime)}.net-card code{display:block;margin:.5rem 0;padding:.6rem;background:var(--base);border-radius:7px;overflow-wrap:anywhere;user-select:all}@media(max-width:800px){.net-grid{grid-template-columns:1fr}}
 </style>
 <main>
-<header class="top"><div class="brand">IT<em>Panda</em><span class="version">v12</span></div><div class="top-tools"><button class="theme" type="button" id="theme">Šviesi tema</button><div class="time">Vilniaus laikas <strong id="clock">--:--</strong></div></div></header>
+<header class="top"><div class="brand">IT<em>Panda</em><span class="version">v13</span></div><div class="top-tools"><button class="theme" type="button" id="theme">Šviesi tema</button><div class="time">Vilniaus laikas <strong id="clock">--:--</strong></div></div></header>
 <section class="hero" aria-label="Pandos kambarys">
 <div class="scene" id="scene" data-view="rest"><span class="tag" id="tag" aria-live="polite">DABAR</span>
 <div class="art" id="art" role="img" aria-label="IT panda ilsisi ant sofos."></div></div>
@@ -61,7 +61,7 @@
 </section>
 </div></section>
 <noscript>Pandos laikrodžiui ir mygtukams reikia įjungto „JavaScript“.</noscript>
-<footer>ITPanda v12 · Bandomoji versija · Tikras laikas, išgalvota panda.</footer>
+<footer>ITPanda v13 · Bandomoji versija · Tikras laikas, išgalvota panda.</footer>
 </main>
 <script src="itpanda-tools-v8.js" defer></script>
 <script>
@@ -89,46 +89,46 @@ const artDescriptions=[
 'Panda sėdi ant sofos ir laiko žaidimų pultelį.'
 ];
 const tips=[
-  "Kompas grybauja? Išsaugok darbą ir perkrauk. Nu jo, Panda irgi nuo šita pradeda.",
+  "Kompas grybauja? Išsaugok darbą ir perkrauk. Nu jo, Panda irgi nuo šita praded.",
   "Internets dinga? Pirma paklausk kolegos, a jam irgi neveik. Iškart aiškiau, kur ieškot bėdos.",
-  "Prieš skambindamas IT, nufotkink klaidą. Iš „kažką išmetė“ Panda dar neišburs, ką ten raše.",
-  "Komps sako, kad vietos nėr? Pirma žvilgtelk į „Atsisiuntimus“. Sistemos aplankus palik ramybėj.",
-  "Ruošies trint svarbų failą? Pirma pabandyk jį atkurt iš kopijos. Jei nepavykst, dar ne laiks trint.",
+  "Prieš skambindams IT, nufotkink klaidą. Iš „kažką išmetė“ Panda dar neišburs, ką ten raše.",
+  "Komps sako, kad vietos nėr? Pirma pažiek į „Atsisiuntimus“. Sistemos aplankus palik ramybėj.",
+  "Ruošies trint svarbų failą? Pirma pabandyk jį atkurt iš kopijas. Jei nepavykst, da ne laiks trint.",
   "Laiške prašo skolą apmokėt tuoj pat? Paskambink numeriu, kurį jau turi. Nuorodos laiške nespausk.",
-  "Per skambutį kolegos sako, kad tavęs negird? Pažiek, a programa pasirinko tą mikrofoną, į kurį šneki.",
-  "Perkeli kompą? Prieš traukdamas laidus nufotkink galą. Paskui nereiks spėliot, kur katras buvo.",
-  "Vienas puslapis neatsidaro? Atverk kitą. Jei antras veikia, dar nereiškia, kad visas internets dingo.",
+  "Per skambutį kolegos saka, kad tavęs negirdž? Pažiek, a programa pasirinko tą mikrofoną, į kurį šneki.",
+  "Perkeli kompą? Prieš traukdamas laidus nufotkink galą. Paskui nereiks spėliot, kur katras buva.",
+  "Viens puslapis neatsidara? Atverk kitą. Jei antras veik, da nereišk, kad visas internets dinga.",
   "Reik parodyt tik klaidą, ne visą darbalaukį? „Win + Shift + S“ ir apibrėžk, ką nori nufotkint.",
-  "Vienas slaptažodis viskam patogu ir tau, ir tam, kas jį atspės. Skirtingus lengviau laikyt slaptažodžių tvarkyklėj.",
-  "Telefonas prašo patvirtint prisijungimą, nors tu niekur nesijungei? Nespausk „Patvirtinti“.",
+  "Viens slaptažodis viskam patogu i tau, i tam, kas jį atspės. Skirtingus lengviau laikyt slaptažodžių tvarkyklėj.",
+  "Telefons praša patvirtint prisijungima, nors tu niekur nesijungei? Nespausk „Patvirtinti“.",
   "Prieš skambutį pabandyk kamerą ir mikrofoną nustatymuose. Nereiks pirmų dviejų minučių bazaryt apie tai, a girdis.",
-  "Per „Wi‑Fi“ skambutis trūkinėja? Tą patį kompą pabandyk pajungt laidu. Jei laidu gerai, žinosi, kur toliau žiūrėt.",
-  "Eini kavos? „Win + L“. Kolegos gali palaukt, kol pats grįši parašyt laiško savo vardu.",
-  "Uždarei ne tą skirtuką? „Ctrl + Shift + T“. Dažniausiai pargrįžta, lyg nieka nebūt buvę.",
-  "Ilgam puslapy ieškai vieno žodžio? „Ctrl + F“. Pelės ratuką palik pailsėt.",
-  "Nori pervadint failą? Pažymėk jį failų naršyklėj ir spausk „F2“. Nereik medžiot punkto meniu.",
-  "Kai ką tik pasakei „oi, ne tą“, pabandyk „Ctrl + Z“. Dažnai paskutinį veiksmą dar galima atšaukt.",
+  "Per „Wi‑Fi“ skambutis trūkinėj? Tą patį kompą pabandyk pajungt laidu. Jei laidu gerai, žinosi, kur toliau žiet.",
+  "Eini kavos? „Win + L“. Kolegos gali palaukt, kol pats grįši parašyt laiška sava vardu.",
+  "Uždarei ne tą skirtuką? „Ctrl + Shift + T“. Dažniausiai pargrįžt, lyg nieka nebūt buvę.",
+  "Ilgam puslapi ieškai viena žodžia? „Ctrl + F“. Pelės ratuką palik pailsėt.",
+  "Nori pervadint faila? Pažymėk jį failų naršyklėj i spausk „F2“. Nereik medžiot punkto meniu.",
+  "Kai ką tik pasakei „oi, ne tą“, pabandyk „Ctrl + Z“. Dažnai paskutini veiksma da gali atšaukt.",
   "A kur tas fails, kuri ką tik išsaugojai? Programoj atverk „Naujausi“ ir pažiek, kuriam aplanke jis guli.",
   "„Sąskaita.pdf.exe“? Čia ne PDF. Žiūrėk į paskutinę galūnę ir failo neatidaryk.",
   "Kelsi ekrano nuotrauką viešai? Pirma apžiūrėk kampus. Ten mėgst likt paštas, kodai ir žinutės.",
-  "Dokumentą siunči tik vienam žmogui? Jam ir duok prieigą. „Visi, turintys nuorodą“ čia nereik.",
+  "Dokumentą siunti tik vienam žmogui? Jam ir duok prieiga. „Visi, turintys nuorodą“ čia nereik.",
   "Netikėtai atsiuntė QR kodą prisijungt? Į puslapį eik per savo išsaugotą nuorodą, ne per tą kvadratėlį.",
   "Vienkartinį kodą vesk tik ten, kur pats pradėjai jungtis. Jei kas skambin ir prašo jį padiktuot, neduok.",
   "Atiduodi kompą remontuot? Pasidaryk svarbių failų kopiją ir bent vieną iš jos atidaryk. Tada žinosi, kad kopija skaitos.",
   "Failas debesy ir dar kitam kompe? Jei jie sinchronizuojasi, ištrynus vienur gali dingt ir kitur. Kopiją laikyk atskirai.",
   "Keiti telefoną? Pirma patikrink, ar naujam veikia autentifikavimo programėlė. Seną išvalysi po to.",
-  "Prieš smarkiai perdarydamas svarbų failą pasidaryk kopiją. Šįkart „Galutinis_v2“ bent turės prasmę.",
-  "Jau spaudi „Siųsti“? Dar pažiek, a prisegei tą failą. Vien vardas „galutinis“ nieko negarantuoj.",
+  "Prieš smarkiai perdarydams svarbu faila pasidaryk kopiją. Šįkart „Galutinis_v2“ bent turės prasmę.",
+  "Jau spaudi „Siųsti“? Da pažiek, a prisegei tą failą. Vien vards „galutinis“ nieka negarantuoj.",
   "„Wi‑Fi“ visos padalos, o interneta nėr? Padalos rodo ryšį iki maršrutizatoriaus. Toliau jau kita istorija.",
-  "Matuoji greitį, nes striginėja? Pirma pristabdyk siuntimus, o antrą testą leisk su tuo pačiu serveriu.",
+  "Matuoji greitį, nes striginėj? Pirma pristabdyk siuntimus, o antrą testą leisk su tuo pačiu serveriu.",
   "Per telefoną su mobiliais duomenim veikia, per „Wi‑Fi“ ne? Taip ir pasakyk IT. Čia jau užuomina, ne vien „neveik“.",
-  "Monitorius rašo „No signal“? Pažiek, a parinkai tą HDMI ar „DisplayPort“ įėjimą, į kurį įkištas laids.",
+  "Monitorius rašo „No signal“? Pažiek, a parinkai tą HDMI ar „DisplayPort“ įėjimą, į kurį įkišts laids.",
   "Abu monitoriai rodo tą patį? „Win + P“ ir „Išplėsti“. Turėsi daugiau vietos, ne antrą to paties vaizdo kopiją.",
-  "Ausinės prijungtos, o garsas vis tiek iš kompa? Garso nustatymuose parink ausines. Vien „prisijungta“ neužtenk.",
+  "Ausines prijungtos, o garsas vis tiek iš kompa? Garso nustatymuose parink ausines. Vien „prisijungta“ neužtenk.",
   "Pelė ant stalo šokinėja? Nuvalyk jutiklį ir pabandyk ant kilimėlio. Ant stiklo ji kartais savo reikalus daro.",
   "USB įrenginys tyli? Junk tiesiai į kompą, be šakotuvo. Bus viena vieta mažiau, kur gali būt bėda.",
-  "Spausdintuvas tyli? Pažiek, a į tą nusiuntei. „Microsoft Print to PDF“ popieriaus netur.",
-  "Nespausdina? Prieš maigydamas „Spausdinti“ dar kartą, pažiek užduočių eilę. Gali jau stovėt devynios tavo kopijos.",
+  "Spausdintuvs tyli? Pažiek, a į tą nusiuntei. „Microsoft Print to PDF“ popieriaus netur.",
+  "Nespausdin? Prieš maigydams „Spausdinti“ da karta, pažiek užduočių eilę. Gali jau stovėt devynios tavo kopijos.",
   "Komps sulėtėja? „Ctrl + Shift + Esc“ atvers užduočių tvarkytuvę. Pažiek, kas tuo metu labiausiai apkraun procesorių ar diską.",
   "Kažkam rodai vieną langą? Bendrink tą langą, ne visą ekraną. Žinutė iš draugo nebus vakaro skaidrė.",
   "„Excel“ suvalge nulį prekės kodo pradžioj? Prieš įklijuodamas nustatyk stulpelį kaip tekstą.",
@@ -138,7 +138,7 @@ const tips=[
   "Nukopijavai aplanką į USB? Atverk kelis failus iš pačios laikmenos, kol originalai da vietoj.",
   "Kopijavims ties 99 %? Da nelupk USB. Palauk, kol baigs, ir tada saugiai išimk.",
   "Naršyklė rėkia „užkrėstas, skambink dabar“? Tuo numeriu neskambink. Uždaryk skirtuką, o jei neramu, susisiek su savo IT.",
-  "Ryšys vis dingsta tuo pačiu metu? Užsirašyk valandą. Du konkretūs laikai naudingiau nei „nu, vis dingsta“."
+  "Ryšys vis dingst tuo pačiu metu? Užsirašyk valandą. Du konkretūs laikai naudingiau nei „nu, vis dingsta“."
 ];
 const fmt=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Vilnius',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
 function local(date){const p=Object.fromEntries(fmt.formatToParts(date).map(x=>[x.type,x.value]));return {min:+p.hour*60 + +p.minute,time:p.hour+':'+p.minute,weekend:['Sat','Sun'].includes(p.weekday)};}
