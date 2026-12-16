@@ -4,42 +4,195 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#151b17"><script>try{if(localStorage.getItem("itpanda-theme")==="light")document.documentElement.dataset.theme="light";}catch{}</script>
 <meta name="description" content="Ką Vilniaus IT panda veikia dabar? Interaktyvi dienotvarkė ir trumpi IT patarimai.">
-<title>ITPanda v13 | Meistro kambarys</title>
+<title>ITPanda v19 | Meistro kambarys</title>
 <style>
-:root{color-scheme:dark;--bg:#151b17;--panel:#1b231d;--ink:#f7f5e9;--soft:#b5c3b4;--line:#3a483d;--lime:#d6fa83;--base:#151c17;--pressed:#2b3b27;--button-ink:#182314;--mono:ui-monospace,Consolas,monospace}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 system-ui,sans-serif}button{font:inherit;cursor:pointer}button:focus-visible{outline:2px solid var(--lime);outline-offset:4px}main{max-width:1180px;padding:0 36px;margin:auto}.top{min-height:84px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:10px}.brand{font-weight:850;font-size:1.55rem;letter-spacing:-.07em}.brand em{font-style:normal;color:var(--lime)}.version{font: .85rem var(--mono);color:var(--soft);margin-left:.7rem}.time{text-align:right;font:.86rem var(--mono);color:var(--soft)}.time strong{color:var(--ink);display:block;font-size:1.12rem}.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:26px;margin:34px 0 26px}.scene{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:20px;align-self:start;background:#253429}.scene svg{display:block;width:100%;height:auto}.tag{position:absolute;z-index:1;top:17px;left:17px;padding:.42rem .65rem;background:#111b16;color:#d6fa83;border-radius:5px;font: .79rem var(--mono);letter-spacing:.07em}.info{display:flex;flex-direction:column;justify-content:center;min-width:0}.kicker,.label{color:var(--lime);font:.83rem var(--mono);letter-spacing:.11em;text-transform:uppercase;margin:0 0 10px}.info h1{font-size:clamp(2.4rem,5vw,4.35rem);letter-spacing:-.085em;line-height:.98;margin:0;text-wrap:balance}.info p:not(.kicker){color:var(--soft);max-width:34ch;margin:15px 0 20px;min-height:3em}.buttons{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);padding:.66rem .92rem;font-weight:650}.btn:hover,.step:hover{border-color:var(--lime)}.btn[hidden]{display:none}.primary{background:var(--lime);color:var(--button-ink);border-color:var(--lime)}.lower{display:grid;grid-template-columns:1.6fr 1fr;gap:26px;margin-bottom:26px}.schedule,.tip{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:19px}.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.step{text-align:left;color:var(--ink);background:var(--base);border:1px solid var(--line);border-radius:7px;padding:.48rem .6rem;line-height:1.25;min-height:52px;font-weight:650;font-size:.95rem}.step small{display:block;font: .78rem var(--mono);color:var(--soft);margin-top:.25em}.step[aria-pressed=true]{border-color:var(--lime);background:var(--pressed)}.tip p:not(.label){margin:0 0 14px;min-height:3em}.tip .buttons{align-items:center}.top-tools{display:flex;align-items:center;gap:12px}.theme{border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);padding:.38rem .63rem;font-weight:650;font-size:.88rem;white-space:nowrap}:root[data-theme=light] .theme{background:var(--pressed);border-color:var(--lime)}.theme:hover{border-color:var(--lime)}
+:root{color-scheme:dark;--bg:#151b17;--panel:#1b231d;--ink:#f7f5e9;--soft:#b5c3b4;--line:#3a483d;--lime:#d6fa83;--base:#151c17;--pressed:#2b3b27;--button-ink:#182314;--mono:ui-monospace,Consolas,monospace}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 system-ui,sans-serif}button{font:inherit;cursor:pointer}button:focus-visible{outline:2px solid var(--lime);outline-offset:4px}main{max-width:1180px;padding:0 36px;margin:auto}.top{min-height:84px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:10px}.brand{font-weight:850;font-size:1.55rem;letter-spacing:-.07em}.brand em{font-style:normal;color:var(--lime)}.version{font: .85rem var(--mono);color:var(--soft);margin-left:.7rem}.time{text-align:right;font:.86rem var(--mono);color:var(--soft)}.time strong{color:var(--ink);display:block;font-size:1.12rem}.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:26px;margin:34px 0 26px}.scene{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:20px;align-self:start;background:#253429}.scene svg{display:block;width:100%;height:auto}.tag{position:absolute;z-index:1;top:17px;left:17px;padding:.42rem .65rem;background:#111b16;color:#d6fa83;border-radius:5px;font: .79rem var(--mono);letter-spacing:.07em}.info{display:flex;flex-direction:column;justify-content:center;min-width:0}.kicker,.label{color:var(--lime);font:.83rem var(--mono);letter-spacing:.11em;text-transform:uppercase;margin:0 0 10px}.info h1{font-size:clamp(2.4rem,5vw,4.35rem);letter-spacing:-.085em;line-height:.98;margin:0;text-wrap:balance}.info p:not(.kicker){color:var(--soft);max-width:34ch;margin:15px 0 20px;min-height:3em}.buttons{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);padding:.66rem .92rem;font-weight:650}.btn:hover,.step:hover{border-color:var(--lime)}.btn[hidden]{display:none}.primary{background:var(--lime);color:var(--button-ink);border-color:var(--lime)}.schedule,.tip{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:19px}.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.step{text-align:left;color:var(--ink);background:var(--base);border:1px solid var(--line);border-radius:7px;padding:.48rem .6rem;line-height:1.25;min-height:52px;font-weight:650;font-size:.95rem}.step small{display:block;font: .78rem var(--mono);color:var(--soft);margin-top:.25em}.step[aria-pressed=true]{border-color:var(--lime);background:var(--pressed)}.tip p:not(.label){margin:0 0 14px;min-height:3em}.tip .buttons{align-items:center}.top-tools{display:flex;align-items:center;gap:12px}.theme{border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);padding:.38rem .63rem;font-weight:650;font-size:.88rem;white-space:nowrap}:root[data-theme=light] .theme{background:var(--pressed);border-color:var(--lime)}.theme:hover{border-color:var(--lime)}
 :root[data-theme=light]{color-scheme:light;--bg:#f4f6ed;--panel:#fffdf6;--ink:#17231b;--soft:#43574a;--line:#abb8a7;--lime:#325c32;--base:#f3f6ea;--pressed:#dcebc8;--button-ink:#fff}
 .info p.panda-reply{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--lime);padding:10px 12px;border-radius:8px;margin:12px 0 0;color:var(--ink);line-height:1.42;max-width:none;min-height:0}.panda-reply:empty{display:none}
-@media(max-width:390px){.top-tools{gap:7px}.time{font-size:.75rem}.theme{padding:.35rem .45rem}.top .version{margin-left:.35rem}}footer{border-top:1px solid var(--line);padding:18px 0;color:var(--soft);font-size:.86rem} .art{aspect-ratio:3/2;transform:scale(1.012);background:#27352c url('itpanda-scenos-v3.png') no-repeat;background-size:200% 300%;background-position:100% 100%}
-.scene[data-view=sleep] .art{background-position:0 0}
-.scene[data-view=morning] .art{background-position:100% 0}
-.scene[data-view=repair] .art{background-position:0 50%}
-.scene[data-view=break] .art{background-position:100% 50%}
-.scene[data-view=remote] .art{background-position:0 100%}
+@media(max-width:390px){.top-tools{gap:7px}.time{font-size:.75rem}.theme{padding:.35rem .45rem}.top .version{margin-left:.35rem}}footer{border-top:1px solid var(--line);padding:18px 0;color:var(--soft);font-size:.86rem} .art{aspect-ratio:3/2;background:#18202a}
 .art.arrive{animation:arrive .32s ease-out}
-.scene:is([data-view=coffee],[data-view=call],[data-view=server]) .art{background-image:url('itpanda-papildomos-scenos-v4.png');background-size:200% 200%}
-.scene[data-view=coffee] .art{background-position:0 0}
-.scene[data-view=call] .art{background-position:100% 0}
-.scene[data-view=server] .art{background-position:0 100%}
 .step[data-current=true]:not([aria-pressed=true]){box-shadow:inset 2px 0 var(--lime)}
 @keyframes arrive{from{opacity:.55}to{opacity:1}}
-@media(max-width:800px){main{padding:0 16px}.top{min-height:64px}.hero,.lower{grid-template-columns:1fr;gap:17px}.hero{margin:19px 0}.info h1{font-size:clamp(2.35rem,9vw,4rem)}.info p:not(.kicker){min-height:0;margin:9px 0 14px}.scene{border-radius:13px}.lower{margin-bottom:20px}.tag{left:10px;top:10px}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+@media(max-width:800px){main{padding:0 16px}.top{min-height:64px}.hero{grid-template-columns:1fr;gap:17px}.hero{margin:19px 0}.info h1{font-size:clamp(2.35rem,9vw,4rem)}.info p:not(.kicker){min-height:0;margin:9px 0 14px}.scene{border-radius:13px}.tag{left:10px;top:10px}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
 .net{margin:0 0 26px}.net>h2{font-size:clamp(1.6rem,4vw,2.1rem);letter-spacing:-.04em;margin:0 0 10px}.net-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.net-card{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:17px}.net-card h3{margin:0 0 5px;font-size:1.15rem}.net-card p{color:var(--soft);margin:7px 0}.net-card a{color:var(--lime)}.net-card button:disabled{opacity:.65;cursor:default}.net-ip{display:block;color:var(--ink);font:700 1rem var(--mono);overflow-wrap:anywhere;margin:10px 0}.net-card a.btn{display:inline-flex;text-decoration:none;color:var(--ink)}
 .net-note{font-size:.86rem}.net-card summary{cursor:pointer;color:var(--lime)}.net-card code{display:block;margin:.5rem 0;padding:.6rem;background:var(--base);border-radius:7px;overflow-wrap:anywhere;user-select:all}@media(max-width:800px){.net-grid{grid-template-columns:1fr}}
+</style><link rel="stylesheet" href="room18.css">
+<style>
+@media (min-width: 801px) {
+  main {
+    max-width: 1696px;
+    padding-inline: clamp(24px, 3vw, 56px);
+    container-type: inline-size;
+  }
+  .hero {
+    --column-gap: clamp(24px, 2.4vw, 44px);
+    column-gap: var(--column-gap);
+    grid-template-columns: minmax(0, 2fr) minmax(min(38%, 360px), 1fr);
+    row-gap: 22px;
+    margin-block: 26px;
+  }
+  .sidebar {
+    display: contents;
+  }
+  .info {
+    align-self: center;
+    padding: 0;
+  }
+  .info h1 {
+    font-size: clamp(2.5rem, 4vw, 4.1rem);
+    letter-spacing: -.065em;
+    line-height: 1.03;
+  }
+  .info p:not(.kicker) {
+    max-width: 42ch;
+  }
+  .info #desc, .info p#voice {
+    font-size: clamp(1rem, 1.09vw, 1.16rem);
+  }
+  .controls {
+    font-size: 1rem;
+  }
+}
+@media (min-width: 1280px) {
+  .sidebar {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    min-width: 0;
+    /* 2/3 of the grid width at a 3:2 picture ratio. */
+    min-height: calc((100cqw - var(--column-gap)) * 4 / 9);
+  }
+  .info {
+    align-self: stretch;
+    margin-block: auto;
+  }
+  #forecast {
+    margin-bottom: 12px;
+    font-size: 1rem;
+  }
+  .schedule {
+    background: transparent;
+    border: 0;
+    padding: 0;
+  }
+  .step {
+    background: var(--panel);
+    padding: .62rem .75rem;
+  }
+  .tip {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 24px;
+    padding: 16px 22px;
+  }
+  .tip .label, .tip p:not(.label) {
+    min-height: 0;
+    margin: 0;
+  }
+  .hero { row-gap: 14px; }
+}
+@media (min-width: 801px) and (max-width: 1279px) {
+  .step { padding-inline: .5rem; }
+  .info .btn { padding-inline: .65rem; }
+}
+@media (min-width: 1280px) and (max-width: 1610px) {
+  .sidebar {
+    gap: 14px;
+    min-height: max(580px, calc((100cqw - var(--column-gap)) * 4 / 9));
+  }
+  .info h1 { font-size: clamp(2.5rem, 3.55vw, 3.5rem); }
+  .info #desc { margin: 10px 0 14px; }
+  .info p#voice { margin-top: 10px; }
+  #holiday { margin-top: 6px; }
+  #forecast { min-height: 26px; margin-bottom: 8px; }
+  .when { margin-bottom: 10px; }
+  .step { padding: .44rem .5rem; min-height: 50px; font-size: .88rem; }
+  .info .btn { padding: .56rem .72rem; }
+}
+@media (max-width: 800px) {
+  .sidebar { display: contents; }
+  .schedule, .tip { margin-top: 10px; }
+  .info #desc { min-height: 3em; }
+  .info .btn { padding-inline: .62rem; }
+}
+
+@media (min-width: 801px) and (max-width: 920px) {
+  .hero { grid-template-columns: 1fr; }
+  .info { align-self: stretch; }
+  .info #desc { min-height: 0; max-width: none; }
+}
+@media (max-width: 425px) {
+  .schedule { padding: 12px 9px; }
+  .step { padding-inline: .33rem; font-size: .86rem; }
+  .step small { font-size: .7rem; }
+}
+@media (max-width: 360px) {
+  .info h1 { min-height: 1.96em; display: grid; align-items: center; }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 921px) and (max-width: 1040px) {
+  .info .btn { font-size: .9rem; padding-inline: .5rem; }
+  .info .buttons { gap: 6px; }
+  #forecast { margin-bottom: 8px; }
+  .when { margin-bottom: 10px; }
+}
 </style>
 <main>
-<header class="top"><div class="brand">IT<em>Panda</em><span class="version">v13</span></div><div class="top-tools"><button class="theme" type="button" id="theme">Šviesi tema</button><div class="time">Vilniaus laikas <strong id="clock">--:--</strong></div></div></header>
+<header class="top"><div class="brand">IT<em>Panda</em><span class="version">v19</span></div><div class="top-tools"><button class="theme" type="button" id="theme">Šviesi tema</button><div class="time">Vilniaus laikas <button id="clockButton" title="Pasaulio laikas"><strong id="clock">--:--</strong></button></div></div></header>
 <section class="hero" aria-label="Pandos kambarys">
-<div class="scene" id="scene" data-view="rest"><span class="tag" id="tag" aria-live="polite">DABAR</span>
-<div class="art" id="art" role="img" aria-label="IT panda ilsisi ant sofos."></div></div>
-<div class="info" aria-live="polite">
-<p class="kicker" id="slot">Pandos dienotvarkė</p><h1 id="title">Ką veikia panda?</h1><p id="desc">Žvilgtelk į meistro kambarį.</p>
-<div class="buttons"><button class="btn" type="button" id="next">Kita scena</button><button class="btn" type="button" id="live" hidden>Grįžti į dabar</button><button class="btn" type="button" id="talk" aria-expanded="false" aria-controls="panda-reply">Ką veiki?</button></div>
-<p class="panda-reply" role="status" id="panda-reply"></p>
-</div></section>
-<div class="lower">
-<section class="schedule" aria-label="Scenų pasirinkimas"><h2 class="label" id="schedule-title">Dienotvarkė</h2><div class="steps" id="steps"></div></section>
-<section class="tip" aria-label="Pandos IT patarimai"><h2 class="label">Pandos IT patarimai</h2><p id="advice" aria-live="polite">Užstrigai a šiaip smalsu? Spausk, Panda ką nors pasakys.</p><div class="buttons"><button type="button" class="btn primary" id="advise">Duok patarimą</button></div></section>
-</div>
+  <div class="picture">
+    <div class="scene" id="scene" data-view="rest">
+      <div id="frame">
+        <div class="art" id="art" role="img" aria-label="IT panda ilsisi ant sofos.">
+          <div id="drawing" aria-hidden="true"></div>
+          <canvas id="dimmer" width="768" height="512" aria-hidden="true"></canvas>
+          <canvas id="sky" aria-hidden="true"></canvas>
+        </div>
+        <div id="targets"></div>
+      </div>
+    </div>
+    <div class="controls">
+      <button id="guide" aria-expanded="false" aria-controls="manual">Kur spaust?</button>
+      <button id="radio" aria-pressed="false">Įjungti garsą</button>
+    </div>
+    <section id="manual" hidden aria-label="Ką galima paspausti">
+      <div id="mapText"></div>
+      <p>Paspausk laiką viršuje – pamatysi pasaulio laikrodžius. Orų prognozę rasi ir paspaudęs „Vilnius“.</p>
+      <p>Pabandyk dešimt kartų bakstelt Pandą arba klaviatūra surinkt PANDA.</p>
+      <button id="feed" class="theme">Pašert žuvytes</button>
+      <button id="hideGuide" class="theme">Paslėpt</button>
+    </section>
+  </div>
+  <div class="sidebar">
+  <div class="info" aria-live="polite">
+    <button id="forecast">Vilnius · orai ↗</button>
+    <div class="when"><span class="tag" id="tag">DABAR</span><p class="kicker" id="slot">Pandos dienotvarkė</p></div>
+    <h1 id="title">Ką veikia panda?</h1>
+    <p id="desc">Žvilgtelk į meistro kambarį.</p>
+    <div class="buttons">
+      <button class="btn" type="button" id="next">Kita scena</button>
+      <button class="btn" type="button" id="live" hidden>Grįžti į dabar</button>
+      <button class="btn" type="button" id="talk" aria-expanded="false" aria-controls="panda-reply">Ką veiki?</button>
+    </div>
+    <p id="voice" role="status"></p>
+    <p class="panda-reply" role="status" id="panda-reply"></p>
+    <small id="holiday"></small>
+  </div>
+  <section class="schedule" aria-label="Scenų pasirinkimas"><h2 class="label" id="schedule-title">Dienotvarkė</h2><div class="steps" id="steps"></div></section>
+  </div>
+  <section class="tip" aria-label="Pandos IT patarimai"><h2 class="label">Pandos IT patarimai</h2><p id="advice" aria-live="polite">Užstrigai a šiaip smalsu? Spausk, Panda ką nors pasakys.</p><div class="buttons"><button type="button" class="btn primary" id="advise">Duok patarimą</button></div></section>
+</section>
+<dialog id="tank" aria-labelledby="fishTitle">
+  <form method="dialog"><button class="theme" aria-label="Užverti">✕</button></form>
+  <h2 id="fishTitle">Pandos akvariumas</h2>
+  <canvas id="water" width="720" height="360"></canvas>
+  <p id="fishReply" role="status">Žuvys lauk pietų.</p>
+  <button class="btn" id="meal">Pašert žuvytes</button>
+</dialog>
+<dialog id="details"><form method="dialog"><button class="theme" aria-label="Užverti">✕</button></form><h2 id="heading"></h2><div id="rows"></div><a id="credit" href="https://open-meteo.com/">Open-Meteo · CC BY 4.0</a></dialog>
 <section class="net" aria-labelledby="net-title">
 <h2 id="net-title">Pandos IT įrankiai</h2>
 <div class="net-grid">
@@ -61,7 +214,7 @@
 </section>
 </div></section>
 <noscript>Pandos laikrodžiui ir mygtukams reikia įjungto „JavaScript“.</noscript>
-<footer>ITPanda v13 · Bandomoji versija · Tikras laikas, išgalvota panda.</footer>
+<footer><a href="https://kolekcija.povilaitis.lt/" target="_blank" rel="noopener">„Mazdos“ kolekcija ↗</a>ITPanda v19 · Bandomoji versija · Tikras laikas, išgalvota panda.</footer>
 </main>
 <script src="itpanda-tools-v8.js" defer></script>
 <script>
@@ -141,10 +294,17 @@ const tips=[
   "Ryšys vis dingst tuo pačiu metu? Užsirašyk valandą. Du konkretūs laikai naudingiau nei „nu, vis dingsta“."
 ];
 const fmt=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Vilnius',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
-function local(date){const p=Object.fromEntries(fmt.formatToParts(date).map(x=>[x.type,x.value]));return {min:+p.hour*60 + +p.minute,time:p.hour+':'+p.minute,weekend:['Sat','Sun'].includes(p.weekday)};}
-function which(m,weekend){return m<420||m>=1380?0:m<495?1:m<540?2:weekend?8:m<630?3:m<720?4:m<780?5:m<960?6:m<1080?7:8;}
+function local(date){const p=Object.fromEntries(fmt.formatToParts(date).map(x=>[x.type,x.value]));return {weekday:p.weekday,min:+p.hour*60 + +p.minute,time:p.hour+':'+p.minute,weekend:['Sat','Sun'].includes(p.weekday)};}
+function which(m,weekend,weekday){
+ if(weekday==="Mon"&&m<450)return 0;
+ if(weekday==="Fri"&&m>=1020&&m<1380)return 8;
+ return m<420||m>=1380?0:m<495?1:m<540?2:weekend?8:m<630?3:m<720?4:m<780?5:m<960?6:m<1080?7:8;}
 function weekendWork(i,t){return t.weekend&&i>=3&&i<=7;}
-function sceneTime(i,t){return i===8&&t.weekend?'09:00–23:00':scenes[i][2];}
+function sceneTime(i,t){
+ if(t.weekday==='Mon'&&i<2)return ['23:00–07:30','07:30–08:15'][i];
+ if(t.weekday==='Sun'&&i===0)return '23:00–07:30';
+ if(t.weekday==='Fri'&&i>=7)return i===7?'16:00–17:00':'17:00–23:00';
+ return i===8&&t.weekend?'09:00–23:00':scenes[i][2];}
 const el=id=>document.getElementById(id);
 const replies=["Mmm… maršrutizatorius dar nemieg. Manęs nežadink.","Dantis valaus. Kompo vonioj nebėr, patikrinau.","Geriu kavą. Antram puodeliui slaptažodžia nereik.","Tvarkau kompą. Radau vieną laisvą varžtą ir du, kurių neturėtų trūkt.","Pas klientą. Klausiau, kas buvo prieš dingstant ryšiui. Saka: „Nieka nedarėm.“","Pietauju. Daba pietūs, ne nuotolinis prisijungims.","Prisijungiau nuotoliu. Gali pelės nebelaikyt, daba ji mano.","Žymiu kabelius ant abiejų galų. Pati sau rytoj padėkosiu.","Ilsiuos. Jeigu čia dėl kompa, pirma pabandyk perkraut."];
 const preferences={get(key){try{return localStorage.getItem(key);}catch{return null;}},set(key,value){try{localStorage.setItem(key,value);}catch{}}};
@@ -172,29 +332,33 @@ function drawTip(state,count,random=Math.random){
 }
 const savedTips=preferences.get(tipKey);
 let tipState=savedTips?loadTips(savedTips,tips.length):migrateTips(preferences.get(legacyTipKey),tips.length);
-let preview=null, visible=-1, atWeekend=null, talking=false;
-function renderReply(){el('talk').setAttribute('aria-expanded',talking);el('talk').textContent=talking?'Užverti atsakymą':'Ką veiki?';el('panda-reply').textContent=talking?replies[visible]:'';}
+const query=new URLSearchParams(location.search);
+const firstScene=query.get("scena");
+const lightLabels={saule:"SAULĖ",debesys:"APSINIAUKĘ",lietus:"LIETUS",naktis:"NAKTIS"};
+let controllerPreview=firstScene==="pultelis";
+let preview=controllerPreview?8:firstScene==="remontas"?3:firstScene==="nuotoliu"?6:null, visible=-1, shownDay=null, talking=false;
+function renderReply(){el('talk').setAttribute('aria-expanded',talking);el('talk').textContent=talking?'Užverti atsakymą':'Ką veiki?';el('panda-reply').textContent=talking?(visible===3&&el('scene').dataset.light==='off'?'Laukiu, kol šviesą įjungsi. Tamsoj da varžtuką pamesiu.':replies[visible]):'';}
 function renderTheme(){const light=document.documentElement.dataset.theme==='light';el('theme').textContent=light?'Tamsi tema':'Šviesi tema';document.querySelector('meta[name=theme-color]').setAttribute('content',light?'#f4f6ed':'#151b17');}
 el('theme').addEventListener('click',()=>{const name=document.documentElement.dataset.theme==='light'?'dark':'light';document.documentElement.dataset.theme=name;preferences.set('itpanda-theme',name);renderTheme();});
 renderTheme();
-const buttons=scenes.map((s,i)=>{const b=document.createElement('button');b.type='button';b.className='step';const label=document.createElement('span');label.textContent=s[1];const time=document.createElement('small');time.textContent=s[2];b.append(label,time);b.addEventListener('click',()=>{preview=i;render();});el('steps').append(b);return b;});
+const buttons=scenes.map((s,i)=>{const b=document.createElement('button');b.type='button';b.className='step';const label=document.createElement('span');label.textContent=s[1];const time=document.createElement('small');time.textContent=s[2];b.append(label,time);b.addEventListener('click',()=>{controllerPreview=false;preview=i;render();});el('steps').append(b);return b;});
 function render(now=new Date()){
- const t=local(now), automatic=which(t.min,t.weekend), i=preview??automatic, s=scenes[i];
+ const t=local(now), automatic=which(t.min,t.weekend,t.weekday), i=preview??automatic, s=scenes[i];
  el('clock').textContent=t.time;
- if(visible!==i||atWeekend!==t.weekend){
+ if(visible!==i||shownDay!==t.weekday){
   el('scene').dataset.view=s[0];const art=el('art');art.setAttribute('aria-label',artDescriptions[i]);if(visible!==-1){art.classList.remove('arrive');void art.offsetWidth;art.classList.add('arrive');}
   el('title').textContent=s[3];el('desc').textContent=s[4];
   el('schedule-title').textContent='Visos scenos';
   buttons.forEach((b,j)=>{b.setAttribute('aria-pressed',j===i);b.querySelector('small').textContent=weekendWork(j,t)?'Darbo dienomis':sceneTime(j,t);});
-  visible=i;atWeekend=t.weekend;if(talking)renderReply();
+  visible=i;shownDay=t.weekday;if(talking)renderReply();
  }
- el('tag').textContent=preview===null?'DABAR':'PERŽIŪRA';
+ el('tag').textContent=preview===null?'DABAR':Object.hasOwn(lightLabels,query.get('metas'))?'PERŽIŪRA · '+lightLabels[query.get('metas')]:'PERŽIŪRA';
  el('slot').textContent=sceneTime(i,t)+(weekendWork(i,t)?' darbo dienomis':' Vilniaus laiku');
  buttons.forEach((b,j)=>{const cur=String(j===automatic);if(b.dataset.current!==cur)b.dataset.current=cur;});
  el('live').hidden=preview===null;
 }
-el('next').addEventListener('click',()=>{preview=(visible+1)%scenes.length;render();});
-el('live').addEventListener('click',()=>{preview=null;render();el('next').focus();});
+el('next').addEventListener('click',()=>{controllerPreview=false;preview=(visible+1)%scenes.length;render();});
+el('live').addEventListener('click',()=>{controllerPreview=false;preview=null;render();el('next').focus();});
 el('advise').addEventListener('click',()=>{
  const saved=preferences.get(tipKey);if(saved)tipState=loadTips(saved,tips.length);
  el('advice').textContent=tips[drawTip(tipState,tips.length)];preferences.set(tipKey,JSON.stringify(tipState));
@@ -203,4 +367,4 @@ el('talk').addEventListener('click',()=>{talking=!talking;renderReply();});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)render();});
 render();setInterval(render,1000);
 </script>
-</html>
+<script src="room19.js"></script></html>
