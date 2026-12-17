@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#151b17"><script>try{if(localStorage.getItem("itpanda-theme")==="light")document.documentElement.dataset.theme="light";}catch{}</script>
 <meta name="description" content="Ką Vilniaus IT panda veikia dabar? Interaktyvi dienotvarkė ir trumpi IT patarimai.">
-<title>ITPanda v19 | Meistro kambarys</title>
+<title>ITPanda v20 | Meistro kambarys</title>
 <style>
 :root{color-scheme:dark;--bg:#151b17;--panel:#1b231d;--ink:#f7f5e9;--soft:#b5c3b4;--line:#3a483d;--lime:#d6fa83;--base:#151c17;--pressed:#2b3b27;--button-ink:#182314;--mono:ui-monospace,Consolas,monospace}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 system-ui,sans-serif}button{font:inherit;cursor:pointer}button:focus-visible{outline:2px solid var(--lime);outline-offset:4px}main{max-width:1180px;padding:0 36px;margin:auto}.top{min-height:84px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:10px}.brand{font-weight:850;font-size:1.55rem;letter-spacing:-.07em}.brand em{font-style:normal;color:var(--lime)}.version{font: .85rem var(--mono);color:var(--soft);margin-left:.7rem}.time{text-align:right;font:.86rem var(--mono);color:var(--soft)}.time strong{color:var(--ink);display:block;font-size:1.12rem}.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:26px;margin:34px 0 26px}.scene{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:20px;align-self:start;background:#253429}.scene svg{display:block;width:100%;height:auto}.tag{position:absolute;z-index:1;top:17px;left:17px;padding:.42rem .65rem;background:#111b16;color:#d6fa83;border-radius:5px;font: .79rem var(--mono);letter-spacing:.07em}.info{display:flex;flex-direction:column;justify-content:center;min-width:0}.kicker,.label{color:var(--lime);font:.83rem var(--mono);letter-spacing:.11em;text-transform:uppercase;margin:0 0 10px}.info h1{font-size:clamp(2.4rem,5vw,4.35rem);letter-spacing:-.085em;line-height:.98;margin:0;text-wrap:balance}.info p:not(.kicker){color:var(--soft);max-width:34ch;margin:15px 0 20px;min-height:3em}.buttons{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);padding:.66rem .92rem;font-weight:650}.btn:hover,.step:hover{border-color:var(--lime)}.btn[hidden]{display:none}.primary{background:var(--lime);color:var(--button-ink);border-color:var(--lime)}.schedule,.tip{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:19px}.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.step{text-align:left;color:var(--ink);background:var(--base);border:1px solid var(--line);border-radius:7px;padding:.48rem .6rem;line-height:1.25;min-height:52px;font-weight:650;font-size:.95rem}.step small{display:block;font: .78rem var(--mono);color:var(--soft);margin-top:.25em}.step[aria-pressed=true]{border-color:var(--lime);background:var(--pressed)}.tip p:not(.label){margin:0 0 14px;min-height:3em}.tip .buttons{align-items:center}.top-tools{display:flex;align-items:center;gap:12px}.theme{border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);padding:.38rem .63rem;font-weight:650;font-size:.88rem;white-space:nowrap}:root[data-theme=light] .theme{background:var(--pressed);border-color:var(--lime)}.theme:hover{border-color:var(--lime)}
 :root[data-theme=light]{color-scheme:light;--bg:#f4f6ed;--panel:#fffdf6;--ink:#17231b;--soft:#43574a;--line:#abb8a7;--lime:#325c32;--base:#f3f6ea;--pressed:#dcebc8;--button-ink:#fff}
@@ -141,7 +141,7 @@
 }
 </style>
 <main>
-<header class="top"><div class="brand">IT<em>Panda</em><span class="version">v19</span></div><div class="top-tools"><button class="theme" type="button" id="theme">Šviesi tema</button><div class="time">Vilniaus laikas <button id="clockButton" title="Pasaulio laikas"><strong id="clock">--:--</strong></button></div></div></header>
+<header class="top"><div class="brand">IT<em>Panda</em><span class="version">v20</span></div><div class="top-tools"><button class="theme" type="button" id="theme">Šviesi tema</button><div class="time">Vilniaus laikas <button id="clockButton" title="Pasaulio laikas"><strong id="clock">--:--</strong></button></div></div></header>
 <section class="hero" aria-label="Pandos kambarys">
   <div class="picture">
     <div class="scene" id="scene" data-view="rest">
@@ -214,7 +214,7 @@
 </section>
 </div></section>
 <noscript>Pandos laikrodžiui ir mygtukams reikia įjungto „JavaScript“.</noscript>
-<footer><a href="https://kolekcija.povilaitis.lt/" target="_blank" rel="noopener">„Mazdos“ kolekcija ↗</a>ITPanda v19 · Bandomoji versija · Tikras laikas, išgalvota panda.</footer>
+<footer><a href="https://kolekcija.povilaitis.lt/" target="_blank" rel="noopener">„Mazdos“ kolekcija ↗</a>ITPanda v20 · Bandomoji versija · Tikras laikas, išgalvota panda.</footer>
 </main>
 <script src="itpanda-tools-v8.js" defer></script>
 <script>
@@ -367,4 +367,4 @@ el('talk').addEventListener('click',()=>{talking=!talking;renderReply();});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)render();});
 render();setInterval(render,1000);
 </script>
-<script src="room19.js"></script></html>
+<script src="room20.js"></script></html>
